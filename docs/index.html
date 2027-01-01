@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Apprendre Kenshi</title>
+<meta name="description" content="Guide en français du jeu Kenshi, pensé pour débuter : dix chapitres courts, une carte interactive où l'on touche un point pour voir les ennemis, les ressources et qui viendra attaquer une base, et des tableaux triables d'armes, armures, races, nourriture et recherches. Style livret de stratégie japonais, jaune et vert-de-gris. Aussi : wiki, tutoriel, solution, carte de Kenshi.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f3c52f'/%3E%3Cpath d='M25 4 9 20l3 3L28 7zM7 21l4 4-5 3-2-2z' fill='%231a1710'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="top">
+  <a class="brand" href="#accueil">Apprendre Kenshi</a>
+  <form class="find" role="search">
+    <label for="q">Chercher</label>
+    <input id="q" type="search" autocomplete="off" placeholder="Une arme, une ville, un ennemi">
+    <div id="hits" role="listbox" hidden></div>
+  </form>
+</header>
+
+<div class="book">
+<nav class="index" aria-label="Sommaire">
+  <h2>Apprendre</h2>
+  <ol>
+<li><a href="#depart">Choisir son départ</a></li>
+<li><a href="#premiere-heure">La première heure</a></li>
+<li><a href="#survivre">Rester en vie</a></li>
+<li><a href="#argent">Gagner de l'argent</a></li>
+<li><a href="#combat">Se battre</a></li>
+<li><a href="#recruter">Recruter</a></li>
+<li><a href="#taches">Donner des tâches</a></li>
+<li><a href="#base">S'installer</a></li>
+<li><a href="#voyager">Voyager</a></li>
+<li><a href="#factions">Les factions</a></li>
+  </ol>
+  <h2>Consulter</h2>
+  <ul>
+    <li><a href="#carte">Carte</a></li>
+    <li><a href="#races">Races</a></li>
+    <li><a href="#armes">Armes</a></li>
+    <li><a href="#armures">Armures</a></li>
+    <li><a href="#protheses">Prothèses</a></li>
+    <li><a href="#nourriture">Nourriture</a></li>
+    <li><a href="#recherches">Recherches</a></li>
+  </ul>
+</nav>
+
+<main id="contenu">
+
+<section class="view home" id="v-accueil">
+  <h1>Par où commencer dans Kenshi</h1>
+  <p class="lead">Dix chapitres pour tenir les premières heures. Une carte qui dit ce qui t'attend, et qui viendra si tu bâtis là.</p>
+  <div class="slot" data-map></div>
+  <h2>Le parcours</h2>
+  <ol class="steps">
+<li><a href="#depart"><b>Choisir son départ</b><span>Une race, un point de départ, et pourquoi Vagabond.</span></a></li>
+<li><a href="#premiere-heure"><b>La première heure</b><span>Miner, vendre, manger, dormir. Rien d'autre.</span></a></li>
+<li><a href="#survivre"><b>Rester en vie</b><span>Ce que veulent dire les barres, et comment on meurt vraiment.</span></a></li>
+<li><a href="#argent"><b>Gagner de l'argent</b><span>Cinq métiers, du plus sûr au plus rentable.</span></a></li>
+<li><a href="#combat"><b>Se battre</b><span>On progresse contre plus fort que soi, à condition de se relever.</span></a></li>
+<li><a href="#recruter"><b>Recruter</b><span>Qui prendre, où, et lesquels ne coûtent rien.</span></a></li>
+<li><a href="#taches"><b>Donner des tâches</b><span>Une touche à retenir, et le jeu travaille seul.</span></a></li>
+<li><a href="#base"><b>S'installer</b><span>D'abord une maison en ville, la base ensuite.</span></a></li>
+<li><a href="#voyager"><b>Voyager</b><span>Où aller, dans quel ordre, et ce qui ne pardonne pas.</span></a></li>
+<li><a href="#factions"><b>Les factions</b><span>Qui te laisse entrer, qui te réduit en esclavage.</span></a></li>
+  </ol>
+</section>
+
+<article class="view chapter" id="v-depart">
+<h1>Choisir son départ</h1>
+<p class="lead">Une race, un point de départ, et pourquoi Vagabond.</p>
+<p>Prends <strong>Vagabond</strong> (Wanderer). Un personnage, 1 000 cats, une arme rouillée, et le Hub sous les pieds : c'est le départ que les développeurs présentent comme la façon normale de jouer.</p>
+<div class="widget" data-widget="starts"></div>
+<h2>La race</h2>
+<p><strong>Vert-Landais</strong> (Greenlander) pour une première partie. Aucune faiblesse, et c'est l'une des deux seules races que la Nation Sacrée laisse tranquilles.</p>
+<p>Les autres ont un vrai prix :</p>
+<ul>
+<li><strong>Shek</strong> : plus fort, plus solide, mais mange 25 % de plus.</li>
+<li><strong>Ruche</strong> (Hive) : mange presque moitié moins, court vite, mais pas de chaussures, et la Nation Sacrée les chasse.</li>
+<li><strong>Squelette</strong> (Skeleton) : ne mange jamais, 200 PV partout, mais se répare au lieu de se soigner, et se fait attaquer à vue par la Nation Sacrée.</li>
+</ul>
+<p>Le détail est dans <a href="#races">Races</a>.</p>
+<h2>Les options</h2>
+<p>Avant de lancer, baisse <strong>Raids de ville : taille</strong> et <strong>Raids de ville : fréquence</strong> pour une première base.</p>
+<a class="next" href="#premiere-heure"><span>Chapitre suivant</span><b>La première heure</b></a>
+</article>
+
+<article class="view chapter" id="v-premiere-heure">
+<h1>La première heure</h1>
+<p class="lead">Miner, vendre, manger, dormir. Rien d'autre.</p>
+<p>Tu ne gagnes aucun combat pour l'instant, même contre un bandit affamé. L'objectif est un sac, un kit de soin et trois jours de nourriture.</p>
+<ol>
+<li><strong>Mets en pause</strong> avec <kbd>Espace</kbd>. Tout se commande en pause, autant que tu veux.</li>
+<li><strong>Trouve du cuivre.</strong> Il y a des filons autour du Hub. Clic droit sur le filon pour miner, <kbd>Maj</kbd> + clic droit pour que ce soit une tâche permanente.</li>
+<li><strong>Vends au bar.</strong> Garde <kbd>Alt</kbd> enfoncé pour voir les enseignes. Beaucoup de boutiques ferment la nuit.</li>
+<li><strong>Achète à manger</strong>, puis un <strong>kit de premiers secours</strong>. La nourriture se mange toute seule depuis l'inventaire.</li>
+<li><strong>Dors au lit du bar</strong> dès que tu es blessé. C'est payant, et ça vaut le prix.</li>
+<li><strong>Cours</strong> quand un groupe arrive. Courir fait monter l'Athlétisme, perdre fait monter la Robustesse.</li>
+</ol>
+<blockquote>
+<p>Le Hub n'a pas de gardes. <strong>Skinne</strong> (Squin), à 1,8 km au sud-ouest, en a de très bons, avec du cuivre près des portes. Attire les bandits jusqu'à eux, puis ramasse ce qui tombe.</p>
+</blockquote>
+<h2>Les touches utiles</h2>
+<div class="widget" data-widget="keys"></div>
+<p>Le jeu est réglé pour un clavier QWERTY : passe la caméra en ZQSD dans les options.</p>
+<a class="next" href="#survivre"><span>Chapitre suivant</span><b>Rester en vie</b></a>
+</article>
+
+<article class="view chapter" id="v-survivre">
+<h1>Rester en vie</h1>
+<p class="lead">Ce que veulent dire les barres, et comment on meurt vraiment.</p>
+<p>Tomber n'est pas mourir. On meurt quand la tête, la poitrine ou le ventre descend à l'opposé de son maximum, soit −100 pour un humain, ou en se vidant de son sang.</p>
+<div class="widget" data-widget="body"></div>
+<h2>Après un combat</h2>
+<ul>
+<li><strong>Le rouge saigne.</strong> Bande tout de suite : ça continue de descendre tant que personne ne soigne.</li>
+<li><strong>Bras ou jambe sous 0</strong> : le membre ne répond plus. Une <strong>attelle</strong> (Splint Kit) le remet en service en attendant.</li>
+<li><strong>Sous −100, sur un coup tranchant</strong>, le membre part pour de bon. Il reste les <a href="#protheses">prothèses</a>.</li>
+<li><strong>« Mourant »</strong> : quelqu'un d'autre doit le soigner. Seul, c'est fini.</li>
+</ul>
+<blockquote>
+<p>Garde toujours quelqu'un hors du combat, caché, avec un kit. C'est la meilleure raison de recruter tôt.</p>
+</blockquote>
+<h2>Manger</h2>
+<p>Chaque personnage mange ce qu'il porte. La nourriture dans un <strong>sac à dos</strong> est partagée avec toute l'escouade. Un personnage chargé a plus faim ; au lit, la faim descend trois fois moins vite.</p>
+<div class="widget" data-widget="food"></div>
+<h2>Pris, mais pas fini</h2>
+<p><strong>Prison</strong> : attends la fin de la peine, fais payer la caution par un autre, ou crochète la cage. Ta propre cage ajoute 10 points de malus en Crochetage.</p>
+<p><strong>Esclavage</strong> : retire d'abord la tâche <strong>Esclave obéissant</strong> avec la croix, sinon ton personnage retourne travailler tout seul. Crochète ensuite les fers, de nuit, quand personne ne regarde. Tu restes reconnaissable un moment : évite les villes.</p>
+<a class="next" href="#argent"><span>Chapitre suivant</span><b>Gagner de l'argent</b></a>
+</article>
+
+<article class="view chapter" id="v-argent">
+<h1>Gagner de l'argent</h1>
+<p class="lead">Cinq métiers, du plus sûr au plus rentable.</p>
+<h2>Miner</h2>
+<p>Lent, sûr, et le sac plein fait monter la Force. Deux ou trois mineurs devant une ville gardée paient toute la suite. Avec un bâtiment à toi, un <strong>stockage de cuivre</strong> automatise le transport : voir <a href="#taches">Donner des tâches</a>.</p>
+<h2>Ramasser derrière les gardes</h2>
+<p>Les gardes tuent, toi tu fouilles. Le jeu compte l'équipement pillé au quart de sa valeur et le reste à la moitié : prends ce qui est léger et cher, laisse les armures lourdes.</p>
+<h2>Voler</h2>
+<p>De nuit, en mode <strong>Furtif</strong>, porte fermée derrière toi. Le pourcentage affiché est ta chance de réussite.</p>
+<p>Ne revends jamais à la faction volée. Va dans une autre ville, ou chez un receleur : il prend tout, sans risque, mais paie moins.</p>
+<h2>Chasser les primes</h2>
+<p>Assomme la cible, porte-la jusqu'au poste de police, parle au chef. Une tête mise à prix s'attaque librement, même en pleine ville.</p>
+<h2>Commercer</h2>
+<p>Les prix changent d'une région à l'autre. Achète là où c'est produit, vends là où c'est rare, et prends une bête de somme dès que tu peux : elle porte, et elle encaisse.</p>
+<blockquote>
+<p><strong>Les Voleurs Shinobi</strong> ont une tour au Hub. L'entrée coûte 10 000 cats et donne des lits, des mannequins d'entraînement, un receleur et 50 % de remise. C'est le premier gros achat qui se rembourse.</p>
+</blockquote>
+<a class="next" href="#combat"><span>Chapitre suivant</span><b>Se battre</b></a>
+</article>
+
+<article class="view chapter" id="v-combat">
+<h1>Se battre</h1>
+<p class="lead">On progresse contre plus fort que soi, à condition de se relever.</p>
+<h2>On apprend contre plus fort</h2>
+<p>Contre un adversaire <strong>10 niveaux au-dessus</strong>, l'expérience double. <strong>25 niveaux en dessous</strong>, elle tombe à zéro. Frapper des bandits affamés n'apprend vite plus rien.</p>
+<p>La <strong>Robustesse</strong> compte plus que l'attaque au début. À 0, tu prends 65 % de dégâts en plus ; vers 100, 65 % en moins. Elle monte en encaissant, et en se relevant sous le nez de l'ennemi.</p>
+<h2>Les postures</h2>
+<div class="widget" data-widget="stances"></div>
+<h2>À plusieurs</h2>
+<p>Un personnage ne se fait frapper que par <strong>un ennemi à la fois</strong>, sauf contre les grosses bêtes. Le nombre ne tue pas d'un coup : il épuise. À trois contre un, vous encerclez ; à un contre trois, tu recules vers une porte.</p>
+<h2>Quelle arme</h2>
+<div class="widget" data-widget="classes"></div>
+<p>Prends une arme que ta Force supporte. Une arme trop lourde frappe lentement, même si elle entraîne. En intérieur, les armes longues perdent jusqu'à 8 points : garde une arme secondaire courte à la ceinture.</p>
+<h2>Quelle armure</h2>
+<p>Tête, poitrine, ventre, dans cet ordre : ce sont les trois qui tuent. Regarde la <strong>couverture</strong> avant le prix, puis les malus. Une armure lourde casse l'esquive, la furtivité et la Dextérité. Tout est triable dans <a href="#armures">Armures</a>.</p>
+<h2>S'entraîner</h2>
+<ul>
+<li><strong>Force</strong> : marche chargé, ou porte un blessé (il compte pour 30 kg).</li>
+<li><strong>Robustesse</strong> : perds, près d'une ville amie.</li>
+<li><strong>Attaque et défense</strong> : les mannequins pour les premiers niveaux, puis un vrai adversaire désarmé et soigné entre deux rounds.</li>
+<li><strong>Arts martiaux</strong> : pas d'armure lourde, et jamais contre du métal à mains nues au début.</li>
+</ul>
+<a class="next" href="#recruter"><span>Chapitre suivant</span><b>Recruter</b></a>
+</article>
+
+<article class="view chapter" id="v-recruter">
+<h1>Recruter</h1>
+<p class="lead">Qui prendre, où, et lesquels ne coûtent rien.</p>
+<p>On recrute dans les <strong>bars</strong>. Deux personnages changent déjà tout : l'un tombe, l'autre le ramasse. La limite est de 30.</p>
+<h2>Les gratuits</h2>
+<div class="widget" data-widget="recruits"></div>
+<p>Ils n'apparaissent pas toujours, et pas toujours au même endroit. Parle à toute personne qui a un vrai nom.</p>
+<h2>À quoi les employer</h2>
+<div class="widget" data-widget="roles"></div>
+<h2>Les mercenaires</h2>
+<p>On les loue dans les mêmes bars, à la journée. Ils ne servent pas à t'entraîner, mais à passer une zone trop forte ou à défendre une base le temps de finir les murs.</p>
+<a class="next" href="#taches"><span>Chapitre suivant</span><b>Donner des tâches</b></a>
+</article>
+
+<article class="view chapter" id="v-taches">
+<h1>Donner des tâches</h1>
+<p class="lead">Une touche à retenir, et le jeu travaille seul.</p>
+<p><strong><kbd>Maj</kbd> + clic droit</strong> sur une machine, un filon ou un stockage en fait une tâche permanente. Sans Maj, c'est un ordre, fait une fois.</p>
+<p>La liste se lit <strong>de haut en bas</strong>. Un personnage fait la première tâche possible et descend quand il n'y a plus rien à y faire. Glisse pour changer l'ordre, croix pour retirer.</p>
+<div class="widget" data-widget="jobs"></div>
+<h2>Ce qui bloque</h2>
+<ul>
+<li><strong>La machine est pleine.</strong> Il manque un stockage du bon type, ou quelqu'un pour vider.</li>
+<li><strong>Tout le monde dort debout.</strong> Le bouton <strong>Tâches</strong> du personnage est éteint.</li>
+<li><strong>La production rampe.</strong> Il fait noir : pose des lampes, le travail de nuit est plus lent sans lumière.</li>
+<li><strong>Un blessé travaille.</strong> Retire-lui ses tâches et mets-le au lit.</li>
+</ul>
+<a class="next" href="#base"><span>Chapitre suivant</span><b>S'installer</b></a>
+</article>
+
+<article class="view chapter" id="v-base">
+<h1>S'installer</h1>
+<p class="lead">D'abord une maison en ville, la base ensuite.</p>
+<h2>Une maison en ville</h2>
+<p>Un bâtiment à vendre affiche son prix quand on clique dessus. Une <strong>ruine</strong> coûte moins cher, mais se répare avec des matériaux de construction. À l'intérieur : un banc de recherche, des coffres, des lits. Les gardes de la ville font le reste.</p>
+<p>C'est ici que se paie la recherche, sans raid à gérer.</p>
+<div class="widget" data-widget="tech"></div>
+<p>Les livres s'achètent en ville. Les composants rares, eux, sont dans les ruines.</p>
+<h2>Le terrain</h2>
+<p>Ouvre la <strong>prospection</strong> : eau, fertilité, fer, cuivre, pierre. Il faut de l'eau et du fer ; le cuivre est un confort. Prends une hauteur ou un cul-de-sac, avec une seule entrée.</p>
+<p>Trop près d'une ville, la pose s'affiche en bleu : impossible.</p>
+<h2>Qui va venir</h2>
+<p>Construire sur une terre, c'est en déranger le propriétaire. <a href="#carte">Touche un point de la carte</a> : elle liste qui viendra, à partir des règles du jeu. Trois visites à connaître :</p>
+<ul>
+<li><strong>Nation Sacrée, jour de prière.</strong> Un humain va leur répondre. Les autres races restent dedans.</li>
+<li><strong>Cités Unies, impôts.</strong> Paie, ou prépare-toi à une trentaine de soldats dans les trois jours.</li>
+<li><strong>Royaume Shek, tribut.</strong> Seulement quand la base a grossi.</li>
+</ul>
+<h2>L'ordre de construction</h2>
+<ol>
+<li>Une petite maison avec lits et stockage.</li>
+<li>Un puits, puis une pierre et son banc : les matériaux de construction partent vite.</li>
+<li><strong>Le mur et une seule porte</strong>, flèches vers l'extérieur.</li>
+<li>Des <strong>arbalètes sur pied</strong> au-dessus de la porte. Pas besoin de courant, et la hauteur donne portée et précision.</li>
+<li>Un champ, une cuisine, une éolienne.</li>
+<li>Le fer, l'atelier, les armures.</li>
+</ol>
+<blockquote>
+<p>Tu peux partir en expédition : une base laissée seule ne craint rien tant que tu es loin.</p>
+</blockquote>
+<a class="next" href="#voyager"><span>Chapitre suivant</span><b>Voyager</b></a>
+</article>
+
+<article class="view chapter" id="v-voyager">
+<h1>Voyager</h1>
+<p class="lead">Où aller, dans quel ordre, et ce qui ne pardonne pas.</p>
+<p>L'escouade va à la vitesse du plus lent. Allège-le, ou laisse-le à la maison : la fuite reste ta meilleure arme, et elle se décide avant de partir.</p>
+<h2>Par où passer</h2>
+<div class="widget" data-widget="dangers"></div>
+<p>Les classes viennent du niveau, du nombre et de la santé des groupes hostiles que le jeu fait apparaître dans chaque région. Un sol acide fait monter la classe.</p>
+<h2>Les trois pièges du début</h2>
+<ul>
+<li><strong>Vain</strong>, juste à l'ouest du Hub : gorillos et becpointus. Aucune race ne court aussi vite qu'un becpointu.</li>
+<li><strong>Les Îles du Brouillard</strong>, autour d'Hybride (Mongrel) : les Hommes du Brouillard arrivent par quatorze et mangent les blessés.</li>
+<li><strong>Le Marécage</strong>, au sud : araignées sanguinaires, et deux gangs qui se partagent le terrain.</li>
+</ul>
+<h2>Le temps qu'il fait</h2>
+<p>La <strong>pluie acide</strong> et l'<strong>eau acide</strong> brûlent, le <strong>gaz</strong> aussi, la <strong>tempête de sable</strong> aveugle. Chapeau, masque et manteau protègent, mais pas tous de la même chose : la colonne « protège de » des <a href="#armures">armures</a> le dit. Une tente ou n'importe quel toit suffit à attendre.</p>
+<h2>Les ruines</h2>
+<p>C'est là que sont les livres rares et les pièces qu'aucune boutique ne vend. Il faut un bon crocheteur, et de quoi tenir face aux robots de garde. Envoie d'abord un éclaireur furtif compter ce qu'il y a dedans.</p>
+<a class="next" href="#factions"><span>Chapitre suivant</span><b>Les factions</b></a>
+</article>
+
+<article class="view chapter" id="v-factions">
+<h1>Les factions</h1>
+<p class="lead">Qui te laisse entrer, qui te réduit en esclavage.</p>
+<p>Les relations vont de −100 à +100. Soigner les blessés d'une faction les fait monter, toucher à ses gens ou à ses coffres les fait descendre.</p>
+<div class="widget" data-widget="factions"></div>
+<h2>Ce que fait une prime</h2>
+<p>Une prime sur ta tête se paie en prison, ou s'oublie en restant loin. Plus elle est grosse, plus on te reconnaît vite. L'uniforme d'une faction trompe les passants, moins bien les siens.</p>
+<h2>Faire tomber un chef</h2>
+<p>Capturer ou tuer un dirigeant change la carte : des villes sont abandonnées, reprises ou rebaptisées. C'est le vrai « scénario » de Kenshi. Sauvegarde avant, et attends-toi à une armée en retour.</p>
+<a class="next" href="#carte"><span>Et maintenant</span><b>Ouvrir la carte</b></a>
+</article>
+
+<section class="view" id="v-carte">
+  <h1>Carte</h1>
+  <p class="lead">Touche un point : la région, ses ennemis, son sol, et qui viendrait te voir si tu bâtissais là.</p>
+  <div class="slot" data-map></div>
+</section>
+
+<section class="view table-view" id="v-races"><h1>Races</h1><p class="lead">PV par partie du corps, besoins, et ce que chacune apprend 20 % plus vite ou plus lentement.</p><div data-table="races"></div></section>
+<section class="view table-view" id="v-armes"><h1>Armes</h1><p class="lead">Coefficients du jeu, hors qualité de l'arme. 1 est la valeur normale.</p><div data-table="weapons"></div><h2>Qualités</h2><div class="widget" data-widget="grades"></div><h2>Arbalètes</h2><div data-table="crossbows"></div></section>
+<section class="view table-view" id="v-armures"><h1>Armures</h1><p class="lead">Ce qu'elles couvrent, ce qu'elles coûtent en agilité, et de quel temps elles protègent.</p><div data-table="armour"></div></section>
+<section class="view table-view" id="v-protheses"><h1>Prothèses</h1><p class="lead">De la pire à la meilleure qualité. Au-dessus de 100 %, le membre vaut mieux que l'original.</p><div data-table="limbs"></div></section>
+<section class="view table-view" id="v-nourriture"><h1>Nourriture</h1><p class="lead">Ce que chaque plat nourrit, et avec quoi on le cuisine.</p><div data-table="food"></div></section>
+<section class="view table-view" id="v-recherches"><h1>Recherches</h1><p class="lead">Par niveau de banc, avec leur coût et ce qu'il faut avoir avant.</p><div data-table="research"></div></section>
+
+</main>
+</div>
+
+<footer>
+  <p>Chiffres, lieux, rencontres et raids : fichiers de Kenshi 1.0.68. Recrues gratuites : <a href="https://www.kenshi.wiki/w/Unique_Recruits">wiki Kenshi</a>. Danger d'une région : calcul de ce site.</p>
+  <p>Guide de fan, sans lien avec Lo-Fi Games. <a href="https://github.com/awizzz/Kenshi-Tutorial">Code et données</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Apprendre Kenshi</title>
+<meta name="description" content="Guide en français du jeu Kenshi, pensé pour débuter : dix chapitres courts, une carte interactive où l'on touche un point pour voir les ennemis, les ressources et qui viendra attaquer une base, et des tableaux triables d'armes, armures, races, nourriture et recherches. Style livret de stratégie japonais, jaune et vert-de-gris. Aussi : wiki, tutoriel, solution, carte de Kenshi.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f3c52f'/%3E%3Cpath d='M25 4 9 20l3 3L28 7zM7 21l4 4-5 3-2-2z' fill='%231a1710'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="top">
+  <a class="brand" href="#accueil">Apprendre Kenshi</a>
+  <form class="find" role="search">
+    <label for="q">Chercher</label>
+    <input id="q" type="search" autocomplete="off" placeholder="Une arme, une ville, un ennemi">
+    <div id="hits" role="listbox" hidden></div>
+  </form>
+</header>
+
+<div class="book">
+<nav class="index" aria-label="Sommaire">
+  <h2>Apprendre</h2>
+  <ol>
+{{nav}}
+  </ol>
+  <h2>Consulter</h2>
+  <ul>
+    <li><a href="#carte">Carte</a></li>
+    <li><a href="#races">Races</a></li>
+    <li><a href="#armes">Armes</a></li>
+    <li><a href="#armures">Armures</a></li>
+    <li><a href="#protheses">Prothèses</a></li>
+    <li><a href="#nourriture">Nourriture</a></li>
+    <li><a href="#recherches">Recherches</a></li>
+  </ul>
+</nav>
+
+<main id="contenu">
+
+<section class="view home" id="v-accueil">
+  <h1>Par où commencer dans Kenshi</h1>
+  <p class="lead">Dix chapitres pour tenir les premières heures. Une carte qui dit ce qui t'attend, et qui viendra si tu bâtis là.</p>
+  <div class="slot" data-map></div>
+  <h2>Le parcours</h2>
+  <ol class="steps">
+{{steps}}
+  </ol>
+</section>
+
+{{chapters}}
+
+<section class="view" id="v-carte">
+  <h1>Carte</h1>
+  <p class="lead">Touche un point : la région, ses ennemis, son sol, et qui viendrait te voir si tu bâtissais là.</p>
+  <div class="slot" data-map></div>
+</section>
+
+<section class="view table-view" id="v-races"><h1>Races</h1><p class="lead">PV par partie du corps, besoins, et ce que chacune apprend 20 % plus vite ou plus lentement.</p><div data-table="races"></div></section>
+<section class="view table-view" id="v-armes"><h1>Armes</h1><p class="lead">Coefficients du jeu, hors qualité de l'arme. 1 est la valeur normale.</p><div data-table="weapons"></div><h2>Qualités</h2><div class="widget" data-widget="grades"></div><h2>Arbalètes</h2><div data-table="crossbows"></div></section>
+<section class="view table-view" id="v-armures"><h1>Armures</h1><p class="lead">Ce qu'elles couvrent, ce qu'elles coûtent en agilité, et de quel temps elles protègent.</p><div data-table="armour"></div></section>
+<section class="view table-view" id="v-protheses"><h1>Prothèses</h1><p class="lead">De la pire à la meilleure qualité. Au-dessus de 100 %, le membre vaut mieux que l'original.</p><div data-table="limbs"></div></section>
+<section class="view table-view" id="v-nourriture"><h1>Nourriture</h1><p class="lead">Ce que chaque plat nourrit, et avec quoi on le cuisine.</p><div data-table="food"></div></section>
+<section class="view table-view" id="v-recherches"><h1>Recherches</h1><p class="lead">Par niveau de banc, avec leur coût et ce qu'il faut avoir avant.</p><div data-table="research"></div></section>
+
+</main>
+</div>
+
+<footer>
+  <p>Chiffres, lieux, rencontres et raids : fichiers de Kenshi 1.0.68. Recrues gratuites : <a href="https://www.kenshi.wiki/w/Unique_Recruits">wiki Kenshi</a>. Danger d'une région : calcul de ce site.</p>
+  <p>Guide de fan, sans lien avec Lo-Fi Games. <a href="https://github.com/awizzz/Kenshi-Tutorial">Code et données</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
