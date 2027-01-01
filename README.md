@@ -1,5 +1,9 @@
 # Apprendre Kenshi
 
+**[awizzz.github.io/Kenshi-Tutorial](https://awizzz.github.io/Kenshi-Tutorial/)**
+
+[![Le site : la carte et le sommaire du guide](.github/apercu.png)](https://awizzz.github.io/Kenshi-Tutorial/)
+
 Un guide de [Kenshi](https://lofigames.com/) en français, fait pour débuter :
 
 - dix chapitres courts, du premier départ à la première base
@@ -8,7 +12,7 @@ Un guide de [Kenshi](https://lofigames.com/) en français, fait pour débuter :
 
 Les chiffres sortent des fichiers du jeu (version 1.0.68), pas d'un wiki. Chaque nom est donné en français et en anglais, et la recherche comprend aussi la traduction d'origine du jeu.
 
-## Lancer le site
+## Lancer le site chez soi
 
 ```
 python -m http.server -d docs
